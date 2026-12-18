@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b8e37edabd829a69d1002aa74de9a95557cab11f145054639f8a9b95aea79863 -->
+<!-- phil-dev source-sha256=7d9c950d545847c5bdcb39dbe365ab3838658a4ef849db464df564534fbc68a2 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,16 @@
 Tous les changements notables de `phil/shifts` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.0-alpha - 2026-12-18
+
+### Ajouté
+
+- `Clearance\Requirements`, `Attestation`, `BackgroundCheck`, `CheckResult` et `ExpiryNotice` : les attestations que
+  chaque rôle demande, valides pour tout le quart, et une vérification des antécédents favorable pour les rôles auprès
+  de mineurs, valide 1 à 120 mois, 36 par défaut ; d'une vérification, seuls sa date et son résultat ; les avis de ce
+  qui expire dans 1 à 365 jours, 30 par défaut, et l'instant à partir duquel une vérification est purgée.
+- `ShiftRefused::ATTESTATION_REQUIRED` et `ShiftRefused::BACKGROUND_CHECK_REQUIRED`.
 
 ## 0.2.0-alpha - 2026-12-15
 
